@@ -1,6 +1,8 @@
 Портфолио с фильтрами
 ===
 
+[GitHub Pages](https://tanyabazuto.github.io/ra-homework-events-state-1/)
+
 Необходимо реализовать портфолио с фильтрами, аналогичное указанному на изображении.
 
 ![portfolio-all](./assets/portfolio-all.png)
